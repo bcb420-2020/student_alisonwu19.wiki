@@ -1,4 +1,4 @@
-Welcome to the student_alisonwu19 wiki!
+__TOC__
 
 == My info ==
 
