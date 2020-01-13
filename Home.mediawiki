@@ -7,3 +7,5 @@ __TOC__
 
 == Journal Entries ==
 Journal entry 1 - 
+
+== Insights ==
