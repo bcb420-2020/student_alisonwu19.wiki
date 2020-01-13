@@ -34,7 +34,7 @@ __TOC__
 
 
 == Notes ==
-* Builidng the BCB420 Docker file container took at least 45 mins. 
+* Builidng the BCB420 Docker file container took very long time to process. 
 * Docker does not support Windows 10 Home. 
 * Windows 10 64-bit: Pro, Enterprise, or Education (Build 15063 or later) is required.
 
