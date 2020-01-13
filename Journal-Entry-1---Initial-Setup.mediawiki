@@ -1,0 +1,40 @@
+__TOC__
+
+
+== Objective ==
+#Create student page, wiki and journal 
+#Docker setup 
+
+* Date started: 01/12/2020
+* Date completed: 01/12/2020
+* Time estimated: 2h
+* Time taken: 3h
+
+== Progress ==
+==== Create student page, wiki and journal ====
+* Add wiki link to student page
+* Create wiki page
+* Create first journal and recorded the progress 
+
+
+==== Docker Setup ====
+* Upgrade my Windows 10 Home to Windows 10 Education
+* Create an account in Docker
+* Download Docker via [[https://hub.docker.com/?overlay=onboarding]]
+* Clone the repository to create the container: git clone https://github.com/docker/doodle.git
+* Build and tag a Docker image: docker build -t alisonwu19/cheers2019 .
+
+===== Creating the BCB420 Docker file container and image =====
+* Clone the BCB420 Docker repository: git clone  https://github.com/bcb420-2020/General_Course_Info.git
+* Build the container: docker build -t alisonwu19/bcb420 .
+
+== Conclusion ==
+*The support and instructions provided by Docker are easy for new users to follow
+* I am looking forward to use Docker in this course
+
+
+== Notes ==
+* Builidng the BCB420 Docker file container took at least 45 mins. 
+* Docker does not support Windows 10 Home. 
+* Windows 10 64-bit: Pro, Enterprise, or Education (Build 15063 or later) is required.
+
