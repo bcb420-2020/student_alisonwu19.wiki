@@ -6,6 +6,6 @@ __TOC__
 * '''Link to course Repo:''' https://github.com/bcb420-2020/student_alisonwu19
 
 == Journal Entries ==
-Journal entry 1 - 
+Journal entry 1 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-1---Initial-Setup Initial Setup]
 
 == Insights ==
