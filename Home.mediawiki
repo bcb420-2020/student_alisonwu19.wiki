@@ -6,6 +6,9 @@ __TOC__
 * '''Link to course Repo:''' https://github.com/bcb420-2020/student_alisonwu19
 
 == Journal Entries ==
-Journal entry 1 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-1---Initial-Setup Initial Setup]
+* Journal entry 1 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-1---Initial-Setup Initial Setup]
+* Journal entry 2 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-2---Bioinformatics-Basics Bioinformatics Basics]
+* Journal entry 3 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-3---Select-an-Expression-Data-set Select an Expression Data Set]
+* Journal entry 4 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-4---Map-and-Normalization Map and Normalization]
 
 == Insights ==
