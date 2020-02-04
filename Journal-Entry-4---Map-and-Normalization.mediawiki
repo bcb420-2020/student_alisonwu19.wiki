@@ -1,0 +1,43 @@
+__TOC__
+
+
+== Objective ==
+# Download data 
+# Clean the data set
+# Map the data set to HUGO symbols or other symbols
+# Normalize the data and Plot
+
+* Date started: 01/30/2020
+* Date completed: 02/03/2020
+* Time estimated: 10h
+* Time taken: 18h
+
+== Progress ==
+
+==== Download data ====
+* Download the data from GEO
+
+```
+GSE87517 <- getGEOSuppFiles("GSE87517", makeDirectory = FALSE)
+```
+* Parse the raw data into more accessible format (i.e, list or data frame)
+* Check the format and data
+
+==== Clean the data set ====
+* Check if there is any duplicates of genes/ features in the data set
+* Remove duplicates
+
+==== Map the data set ====
+* Map using [[biomaRt | https://bioconductor.org/packages/release/bioc/html/biomaRt.html]]
+    * It is a package in Bioconductor that is single point of access to distributed research data
+
+
+==== Normalize the data and Plot ====
+
+
+== Conclusion ==
+
+
+
+== Notes ==
+
