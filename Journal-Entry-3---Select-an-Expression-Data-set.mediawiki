@@ -1,0 +1,49 @@
+__TOC__
+
+
+== Objective ==
+#Choose an expression data set 
+#Verify if the data set meets the requirements 
+
+* Date started: 01/28/2020
+* Date completed: 01/28/2020
+* Time estimated: 1.5h
+* Time taken: 1.5h
+
+== Progress ==
+==== Select an expression Data set ====
+* Set up a query connection using the library GEOmetadb. 
+* Connect to our newly downloaded GEO meta data database.
+```
+con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
+```
+* Build the query with filters: 
+```
+                             "  gse.submission_date > '2015-01-01' AND",
+                             "  gse.title LIKE '%breast cancer%' AND", 
+                             "  gpl.organism LIKE '%Homo sapiens%' AND",
+                             "  gpl.title LIKE '%HiSeq%' ",
+                             "  ORDER BY gse.submission_date DESC",sep=" ")
+``` 
+* There are 29 studies that are filtered out from the result.
+* Read their supplementary files and find one study that interests me the most.
+* I found that the topic that interested me the most is the composition of T cells during breast tumor progression. 
+
+==== Verify the data set ====
+* Read the [[article | https://www.ncbi.nlm.nih.gov/pubmed/28652380]]. 
+* Understand the experiment. 
+* This study examines the gene expression profiles of leukocytes in normal breast tissues, DCIS, and HER2+ and IDC during breast tumor progression.  
+* It satisfies the requirements:
+    * Good Coverage
+    * Sufficient number of replicates
+    * Under interesting conditions
+    * Can be mapped to human identifiers
+    * high quality experiment 
+
+== Conclusion ==
+* Download the data set and study it
+* Go to the next step: Clean, Map and normalization
+
+
+== Notes ==
+
