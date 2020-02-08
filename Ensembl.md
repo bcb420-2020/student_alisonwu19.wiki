@@ -10,4 +10,3 @@
 
 6. What identifiers are associated with these annotations?
 
-Placeholder
