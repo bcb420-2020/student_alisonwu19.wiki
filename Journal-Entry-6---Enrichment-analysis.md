@@ -1,11 +1,13 @@
+
 == Objective ==
-* Use g:Profiler to perform enrichment analysis 
+# Use g:Profiler to perform enrichment analysis 
 
 * Date started: 02/24/2020
 * Date completed: 02/24/2020
 * Time estimated: 3h
 * Time taken: 2h 30min
 
+== Progress ==
 1. What is the top term returned in each data source?
 * Immune response (GO:0006955)
 * Immune System (REAC:R-HSA-168256)
