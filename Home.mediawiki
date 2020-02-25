@@ -11,5 +11,5 @@ __TOC__
 * Journal entry 3 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-3---Select-an-Expression-Data-set Select an Expression Data Set]
 * Journal entry 4 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-4---Map-and-Normalization Map and Normalization]
 * Journal entry 5 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-5---Gene-annotation Gene annotation example]
-
+* Journal entry 6 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-6---Enrichment-analysis Enrichment Analysis]
 == Insights ==
