@@ -25,13 +25,21 @@ __TOC__
 
 
 ==== Differential Gene expression ====
+* Filter and normalize data
+* Define model matrix
+* Calculate dispersion
+* Calculate differential expression
+* Find top hits
+* MA plot - Highlight genes of interest
+* Heatmap
+
+Questions
 * P-valu for each of the genes in your expression set?
 * how many significantly expressed?
 * Thresold and why? logFC >0 P-valu < 0.05
 * multiple hypothesis testing method and why?
 * how many genes pass correction?
-* MA plot - Highlight genes of interest
-* heatmap
+
 
 == Conclusion ==
 
