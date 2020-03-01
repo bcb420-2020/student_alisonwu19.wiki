@@ -8,8 +8,9 @@ __TOC__
 == Journal Entries ==
 * Journal entry 1 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-1---Initial-Setup Initial Setup]
 * Journal entry 2 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-2---Bioinformatics-Basics Bioinformatics Basics]
-* Journal entry 3 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-3---Select-an-Expression-Data-set Select an Expression Data Set]
-* Journal entry 4 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-4---Map-and-Normalization Map and Normalization]
+* Journal entry 3 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-3---Select-an-Expression-Data-set A1 Select an Expression Data Set]
+* Journal entry 4 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-4---Map-and-Normalization A1 Map and Normalization]
 * Journal entry 5 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-5---Gene-annotation Gene annotation example]
 * Journal entry 6 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-6---Enrichment-analysis Enrichment Analysis]
+* Journal entry 7 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-7---A2 A2]
 == Insights ==
