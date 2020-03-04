@@ -44,14 +44,15 @@ __TOC__
 
 ==== Threshold-over representation analysis ====
 * Install and reference [[gprofiler2 package | https://cran.r-project.org/web/packages/gprofiler2/gprofiler2.pdf]]
-* Plot graphs and charts using methods in gprofiler2 package
+* Plot graphs and charts using methods in gprofiler2 R package
 * The function "gostplot" allows user to retrieve the functional enrichment analysis of gene lists 
 ** if we set INTERACTIVE= TRUE, then the user can mouse over the graph to read all the details
 ** however, html does not seem to support this function
 
 
 == Conclusion ==
-
-
+* Used the gprofiler web portal before and it's not hard to use
+* gprofiler2 R package is very easy to use as well
+** the methods provided in gprofiler2 R package allow users to easily look at the data
 == Notes ==
 
