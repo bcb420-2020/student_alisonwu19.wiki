@@ -35,3 +35,6 @@ Setting the gene size between 15 to 200 is so the geneset is not too large or to
 ** FDR : 0.00
 ** How many genes in its leading edge : 65
 ** Top gene associated with this geneset : PROCR
+
+=== Reference ===
+1. GSEA User Guide: https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
