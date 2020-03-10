@@ -13,4 +13,5 @@ __TOC__
 * Journal entry 5 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-5---Gene-annotation Gene annotation example]
 * Journal entry 6 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-6---Enrichment-analysis Enrichment Analysis]
 * Journal entry 7 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-7---A2 A2]
+* Journal entry 8 - [https://github.com/bcb420-2020/student_alisonwu19/wiki/Journal-Entry-8---GSEA GSEA]
 == Insights ==
