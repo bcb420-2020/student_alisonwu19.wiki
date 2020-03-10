@@ -18,6 +18,7 @@
 === Results ===
 
 1. Explain the reasons for using each of the above parameters.
+Setting the gene size between 15 to 200 is so the geneset is not too large or too small to normalize and to run. This size allows us to have a more significant and specific result. Setting the number of permutation to 1000 can output a more stable and better statistical accuracy. 
 
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
  
