@@ -1,0 +1,24 @@
+* Date started: 03/09/2020
+* Date completed: 03/09/2020
+* Time estimated: 1h
+* Time taken: 1h
+----
+=== Progress ===
+* Download the [[ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes | https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]]
+* Download [[genesets from the baderlab geneset collection | http://download.baderlab.org/EM_Genesets/February_01_2020/]]
+* Register on [[GSEA | https://www.gsea-msigdb.org/gsea/downloads.jsp]]
+
+
+
+
+=== Results ===
+
+1. Explain the reasons for using each of the above parameters.
+
+2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+ 
+i. What is its pvalue, ES, NES and FDR associated with it.
+
+ii. How many genes in its leading edge?
+
+iii. What is the top gene associated with this geneset.
