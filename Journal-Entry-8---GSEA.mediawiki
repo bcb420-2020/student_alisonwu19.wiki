@@ -7,8 +7,12 @@
 * Download the [[ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes | https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]]
 * Download [[genesets from the baderlab geneset collection | http://download.baderlab.org/EM_Genesets/February_01_2020/]]
 * Register on [[GSEA | https://www.gsea-msigdb.org/gsea/downloads.jsp]]
-
-
+* Download GSEA v4.0.3 for Windows
+* Run GSEA Pre-ranked analysis and set the following parameters:
+** max gene size = 200
+** min gene size = 15
+** collapse/Remap to gene symbols = No_Collapse
+** number of permutation = 1000
 
 
 === Results ===
